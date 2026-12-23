@@ -1,0 +1,5 @@
+Record,Actual Label,Actual Traffic,random_forest Prediction,random_forest Result,random_forest Attack Probability (%),decision_tree Prediction,decision_tree Result,decision_tree Attack Probability (%),neural_network Prediction,neural_network Result,neural_network Attack Probability (%)
+1,1,Attack,1,Attack,100.0,1,Attack,100.0,1,Attack,100.0
+2,1,Attack,1,Attack,100.0,1,Attack,100.0,1,Attack,100.0
+3,0,Normal,0,Normal,0.0,0,Normal,0.0,0,Normal,0.02
+4,1,Attack,1,Attack,93.0,1,Attack,100.0,1,Attack,100.0

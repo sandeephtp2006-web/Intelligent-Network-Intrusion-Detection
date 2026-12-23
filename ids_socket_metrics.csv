@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1 Score
+random_forest,100.0,100.0,100.0,100.0
+decision_tree,100.0,100.0,100.0,100.0
+neural_network,100.0,100.0,100.0,100.0
